@@ -11,16 +11,12 @@ in the notebook output.
 - `styles.css` - responsive page styling
 - `script.js` - small client-side rendering and tab/filter interactions
 - `assets/radiology-hero.png` - generated hero image for the page
-- `.github/workflows/pages.yml` - GitHub Pages deployment workflow
-
 ## Publish
 
-After creating a GitHub repository, push this folder:
+After creating a GitHub repository, push this folder and set GitHub Pages to
+publish from the `main` branch root directory:
 
 ```powershell
 git remote add origin <your-github-repo-url>
 git push -u origin main
 ```
-
-The included workflow deploys the root folder to GitHub Pages on each push to
-`main`.
