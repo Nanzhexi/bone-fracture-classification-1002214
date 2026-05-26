@@ -12,6 +12,7 @@ in the notebook output.
 - `script.js` - small client-side rendering and tab/filter interactions
 - `assets/radiology-hero.png` - generated hero image for the page
 - `RUNNING.md` - Chinese instructions for local running and GitHub Pages publishing
+- `骨折分类网页项目运行说明.docx` - Word version of the running instructions
 
 ## Publish
 
