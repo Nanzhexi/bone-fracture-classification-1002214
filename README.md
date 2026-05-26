@@ -11,6 +11,8 @@ in the notebook output.
 - `styles.css` - responsive page styling
 - `script.js` - small client-side rendering and tab/filter interactions
 - `assets/radiology-hero.png` - generated hero image for the page
+- `RUNNING.md` - Chinese instructions for local running and GitHub Pages publishing
+
 ## Publish
 
 After creating a GitHub repository, push this folder and set GitHub Pages to
