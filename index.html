@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Project webpage for a 10-class bone fracture classification notebook using EfficientNet-B3 and stratified 10-fold cross validation.">
+    <title>Bone Fracture 10-Class Classification</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <header class="site-header" data-elevate>
+      <a class="brand" href="#top" aria-label="Bone Fracture Classification home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" role="img">
+            <path d="M9.6 10.4c-1.9 0-3.4-1.5-3.4-3.4S7.7 3.6 9.6 3.6c1.3 0 2.4.7 3 1.7h6.8c.6-1 1.7-1.7 3-1.7 1.9 0 3.4 1.5 3.4 3.4s-1.5 3.4-3.4 3.4c-.9 0-1.7-.3-2.3-.9L11.9 22c.4.6.6 1.2.6 1.9 0 1.9-1.5 3.4-3.4 3.4s-3.4-1.5-3.4-3.4 1.5-3.4 3.4-3.4c.5 0 1 .1 1.5.3l8.2-12.6h-5.9c-.6 1.3-1.8 2.2-3.3 2.2Z"/>
+          </svg>
+        </span>
+        <span>Fracture AI</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#pipeline">Pipeline</a>
+        <a href="#outputs">Outputs</a>
+        <a href="#code">Code</a>
+        <a href="#publish">Publish</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-media" aria-hidden="true"></div>
+        <div class="hero-shade"></div>
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <p class="source-line">EfficientNet-B3 research pipeline</p>
+            <h1 id="hero-title">Bone Fracture 10-Class Classification</h1>
+            <p class="hero-text">
+              A publication-oriented evaluation workflow built from a Colab notebook:
+              transfer learning, stratified 10-fold validation, diagnostic metrics,
+              ROC and PR curves, confusion analysis, and Grad-CAM review.
+            </p>
+            <div class="hero-actions" aria-label="Page shortcuts">
+              <a class="primary-action" href="#pipeline">View pipeline</a>
+              <a class="secondary-action" href="#code">Open code map</a>
+            </div>
+          </div>
+
+          <dl class="hero-facts" aria-label="Notebook summary">
+            <div>
+              <dt>Model</dt>
+              <dd>EfficientNet-B3</dd>
+            </div>
+            <div>
+              <dt>Validation</dt>
+              <dd>Stratified 10-Fold CV</dd>
+            </div>
+            <div>
+              <dt>Input Size</dt>
+              <dd>300 x 300</dd>
+            </div>
+            <div>
+              <dt>Outputs</dt>
+              <dd>CSV, PNG, PDF, JSON</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="status-band" aria-label="Project status">
+        <div class="status-item">
+          <span class="status-dot ready"></span>
+          <span>Static webpage generated from the notebook structure.</span>
+        </div>
+        <div class="status-item">
+          <span class="status-dot pending"></span>
+          <span>Training metrics are not bundled, so result values are left as schema slots.</span>
+        </div>
+        <div class="status-item">
+          <span class="status-dot ready"></span>
+          <span>GitHub Pages workflow included.</span>
+        </div>
+      </section>
+
+      <section class="section-shell overview-grid" aria-labelledby="overview-title">
+        <div class="section-heading">
+          <p class="section-kicker">Notebook map</p>
+          <h2 id="overview-title">From Colab experiment to web presentation</h2>
+        </div>
+        <div class="overview-panel">
+          <h3>Experiment configuration</h3>
+          <div class="config-grid" id="configGrid"></div>
+        </div>
+        <div class="overview-panel">
+          <h3>Metric families</h3>
+          <ul class="metric-list">
+            <li><span>Accuracy</span><strong>overall and balanced</strong></li>
+            <li><span>F1-score</span><strong>macro and weighted</strong></li>
+            <li><span>AUC-ROC</span><strong>macro OvR</strong></li>
+            <li><span>Reliability</span><strong>Cohen's kappa, MCC</strong></li>
+            <li><span>Diagnostics</span><strong>sensitivity, specificity, PPV, NPV</strong></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section-shell" id="pipeline" aria-labelledby="pipeline-title">
+        <div class="section-heading wide">
+          <p class="section-kicker">Pipeline</p>
+          <h2 id="pipeline-title">Reproducible training and evaluation flow</h2>
+        </div>
+        <div class="timeline" id="timeline"></div>
+      </section>
+
+      <section class="section-shell outputs-section" id="outputs" aria-labelledby="outputs-title">
+        <div class="section-heading wide">
+          <p class="section-kicker">Artifacts</p>
+          <h2 id="outputs-title">Expected research outputs</h2>
+        </div>
+        <div class="filter-bar" role="tablist" aria-label="Output filters">
+          <button class="filter-chip is-active" type="button" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="filter-chip" type="button" data-filter="tables" role="tab" aria-selected="false">Tables</button>
+          <button class="filter-chip" type="button" data-filter="figures" role="tab" aria-selected="false">Figures</button>
+          <button class="filter-chip" type="button" data-filter="model" role="tab" aria-selected="false">Model</button>
+        </div>
+        <div class="output-grid" id="outputGrid"></div>
+      </section>
+
+      <section class="section-shell code-section" id="code" aria-labelledby="code-title">
+        <div class="section-heading wide">
+          <p class="section-kicker">Code map</p>
+          <h2 id="code-title">Key notebook blocks</h2>
+        </div>
+        <div class="code-layout">
+          <div class="tab-list" role="tablist" aria-label="Notebook code sections">
+            <button class="code-tab is-active" type="button" role="tab" aria-selected="true" data-code="config">Config</button>
+            <button class="code-tab" type="button" role="tab" aria-selected="false" data-code="dataset">Dataset</button>
+            <button class="code-tab" type="button" role="tab" aria-selected="false" data-code="training">Training</button>
+            <button class="code-tab" type="button" role="tab" aria-selected="false" data-code="evaluation">Evaluation</button>
+          </div>
+          <pre class="code-window" aria-live="polite"><code id="codeBlock"></code></pre>
+        </div>
+      </section>
+
+      <section class="section-shell publish-section" id="publish" aria-labelledby="publish-title">
+        <div class="section-heading">
+          <p class="section-kicker">Deployment</p>
+          <h2 id="publish-title">GitHub Pages ready</h2>
+        </div>
+        <div class="publish-copy">
+          <p>
+            This folder is arranged as a static GitHub Pages site. The included
+            workflow publishes the root directory whenever the repository receives
+            a push on the <code>main</code> branch.
+          </p>
+          <div class="command-box">
+            <code>git remote add origin &lt;your-github-repo-url&gt;</code>
+            <code>git push -u origin main</code>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Bone Fracture 10-Class Classification</span>
+      <span>Notebook-derived static project page</span>
+    </footer>
+  </body>
+</html>
