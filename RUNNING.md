@@ -46,11 +46,7 @@ https://nanzhexi.github.io/bone-fracture-classification-1002214/
 如果希望模拟网站访问方式，可以使用 Python 启动本地服务器。
 
 1. 打开命令行或 PowerShell。
-2. 进入项目文件夹，例如：
-
-```powershell
-cd D:\__easyHelper__\dai\889
-```
+2. 进入解压后的项目文件夹。
 
 3. 执行：
 
